@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-13",
+  "source": "Manually transcribed from developer Windows benchmark console screenshots; single run per workload.",
+  "release": "1.0.0",
+  "runs": [
+    {
+      "python": "3.13.13",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "symbols": 100,
+      "batch_size": 1000,
+      "source_records": 1000000,
+      "unique_events": 972973,
+      "duplicates": 27027,
+      "bars": 20000,
+      "elapsed_seconds": 4.501,
+      "source_records_per_second": 222179,
+      "median_batch_ms": 4.247,
+      "max_batch_ms": 12.273
+    },
+    {
+      "python": "3.13.13",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "symbols": 100,
+      "batch_size": 1000,
+      "source_records": 10000000,
+      "unique_events": 9729730,
+      "duplicates": 270270,
+      "bars": 200000,
+      "elapsed_seconds": 46.815,
+      "source_records_per_second": 213607,
+      "median_batch_ms": 4.245,
+      "max_batch_ms": 38.365
+    }
+  ]
+}
