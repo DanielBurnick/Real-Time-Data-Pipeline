@@ -1,5 +1,7 @@
 # Real-Time Data Pipeline
 
+[![Pipeline tests](https://github.com/DanielBurnick/Real-Time-Data-Pipeline/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/DanielBurnick/Real-Time-Data-Pipeline/actions/workflows/tests.yml)
+
 **Release 1.0.1 | AI-assisted engineering portfolio**
 
 A standalone Python engineering portfolio project demonstrating reliable processing of synthetic streaming events, five-second OHLCV aggregation, and transactional recovery. Built as an AI-assisted demonstration separate from the proprietary Market Intelligence Platform.
